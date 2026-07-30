@@ -1,5 +1,8 @@
 # SPS Desktop Releases
 
+For the SPS product overview and installation guidance, visit
+[Powerpunch777/SPS](https://github.com/Powerpunch777/SPS).
+
 This repository contains only SPS Desktop release artifacts and update metadata. It does not contain SPS Core, Desktop source code, customer data, plugin source code, credentials, or private keys.
 
 Download SPS Desktop only from the [Releases](../../releases) page. A valid Windows update release contains matching files from one signed build:
