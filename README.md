@@ -15,3 +15,12 @@ Download SPS Desktop only from the [Releases](../../releases) page. A valid Wind
 Only the SPS release pipeline may publish a release. Unsigned pilot installers are never uploaded here. Do not attach logs, private workspaces, invitation codes, API keys, or certificates to issues or release discussions.
 
 For product feedback and support, use the official SPS contact route. This artifact channel is intentionally kept small so installed Desktop apps have one stable update source.
+
+## Preview builds
+
+Installation-test previews are published separately in
+[SPS-Desktop-Preview](https://github.com/Powerpunch777/SPS-Desktop-Preview).
+They may be unsigned and deliberately do not include `latest.yml` or blockmap
+metadata. A preview can be used to verify download, installation, removal,
+reinstallation, and first launch; it is not an automatic-update channel and is
+not for production work or irreplaceable workspace data.
