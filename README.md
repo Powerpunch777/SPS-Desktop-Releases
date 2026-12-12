@@ -1,5 +1,7 @@
 # SPS Desktop Releases
 
+> The first Core installer must omit Default Memory, Team Workplane, and internal Discovery/Builder. Publication is subject to the signed release gates below. The entries under Current release record describe published history.
+
 SPS is Redon's local-first Desktop workspace for teams building AI-assisted projects with control over their project sources and tools. This repository's attached GitHub Releases are the official stable installer and automatic-update channel for SPS Desktop.
 
 ## Current release record
